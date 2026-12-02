@@ -3,7 +3,7 @@ import { motion } from "framer-motion";
 import {
   ArrowRight,
   Users,
-  Calendar,
+  GraduationCap,
   MapPin,
   Download,
   MessageCircle,
@@ -24,9 +24,9 @@ export const HeroSection = () => {
       value: "3000+",
     },
     {
-      icon: <Calendar className="w-6 h-6" />,
-      label: "Annual Seminars",
-      value: "17+",
+      icon: <GraduationCap className="w-6 h-6" />,
+      label: "University Partners",
+      value: "15+",
     },
   ];
 
