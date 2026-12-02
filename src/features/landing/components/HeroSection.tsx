@@ -77,7 +77,7 @@ export const HeroSection = () => {
             initial={{ opacity: 0, scale: 0.8 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ delay: 0.2 }}
-            className="inline-flex items-center px-5 py-3 mb-10 transition-all duration-300 border-2 rounded-full shadow-xl backdrop-blur-lg border-white/60 bg-white/20 hover:bg-white/30"
+            className="inline-flex items-center gap-3 px-4 py-2 mb-10 transition-all duration-300 border rounded-full shadow-xl md:px-6 backdrop-blur-lg border-white/30 bg-white/10 hover:bg-white/20"
             style={{
               boxShadow: "0 8px 32px 0 rgba(31, 38, 135, 0.37)",
               backdropFilter: "blur(8px)",
@@ -86,9 +86,13 @@ export const HeroSection = () => {
             <img
               src="ypsl-logo-white.png"
               alt="IEEE Young Professionals Sri Lanka"
-              className="w-auto h-6 md:h-8 lg:h-10 drop-shadow-lg"
-              style={{ maxWidth: 180, filter: "brightness(1.2) contrast(1.2)" }}
+              className="w-auto h-6 md:h-8 drop-shadow-lg"
+              style={{ maxWidth: 160, filter: "brightness(1.2) contrast(1.2)" }}
             />
+            <span className="w-1.5 h-1.5 rounded-full bg-purple-200" aria-hidden="true" />
+            <span className="text-sm font-semibold text-white md:text-lg">
+              IEEE YPSL National Project
+            </span>
           </motion.div>
 
           {/* Main heading */}
@@ -103,15 +107,6 @@ export const HeroSection = () => {
               Inspire
             </span>
           </motion.h1>
-
-          <motion.p
-            initial={{ opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.6 }}
-            className="mb-4 text-xl font-light text-purple-100 md:text-2xl"
-          >
-            National Project
-          </motion.p>
 
           <motion.p
             initial={{ opacity: 0, y: 30 }}
