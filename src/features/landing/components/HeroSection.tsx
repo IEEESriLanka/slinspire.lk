@@ -1,7 +1,15 @@
 import React from "react";
 import { motion } from "framer-motion";
-import { ArrowRight, Users, Calendar, MapPin } from "lucide-react";
+import {
+  ArrowRight,
+  Users,
+  Calendar,
+  MapPin,
+  Download,
+  MessageCircle,
+} from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { APP_CONFIG } from "@/config/constants";
 
 export const HeroSection = () => {
   const stats = [
@@ -123,22 +131,39 @@ export const HeroSection = () => {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 1 }}
-            className="flex flex-col justify-center gap-4 mb-16 sm:flex-row"
+            className="flex flex-col items-center gap-4 mb-16"
           >
+            {/* Row 1: primary CTA */}
             <Button
               size="lg"
-              className="px-8 py-4 text-lg font-semibold text-white transition-all duration-300 bg-purple-600 rounded-full shadow-lg hover:bg-purple-700 hover:shadow-xl"
+              className="w-full px-12 text-xl font-semibold text-white transition-all duration-300 bg-purple-600 rounded-full shadow-lg sm:w-auto py-7 hover:bg-purple-700 hover:shadow-xl"
             >
               Start Your Journey
-              <ArrowRight className="w-5 h-5 ml-2" />
+              <ArrowRight className="w-6 h-6 ml-2" />
             </Button>
-            <Button
-              variant="outline"
-              size="lg"
-              className="px-8 py-4 text-lg font-semibold text-purple-100 transition-colors duration-300 border-purple-300 rounded-full bg-white/10 hover:bg-white/20 hover:text-purple-200 backdrop-blur-sm"
-            >
-              Learn More
-            </Button>
+
+            {/* Row 2: Compass Book download + WhatsApp channel */}
+            <div className="flex flex-col justify-center w-full gap-4 sm:flex-row sm:w-auto">
+              <a
+                href={APP_CONFIG.ASSETS.CAREER_BOOK_PDF}
+                download
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center w-full gap-2 px-8 py-3 text-base font-semibold text-purple-100 transition-all duration-300 border rounded-full sm:w-auto border-purple-300/40 bg-white/10 hover:bg-white/20 hover:text-white backdrop-blur-sm"
+              >
+                <Download className="w-5 h-5" />
+                Download Career Compass Book
+              </a>
+              <a
+                href={APP_CONFIG.SOCIALS.WHATSAPP}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center w-full gap-2 px-8 py-3 text-base font-semibold text-purple-100 transition-all duration-300 border rounded-full sm:w-auto border-purple-300/40 bg-white/10 hover:bg-white/20 hover:text-white backdrop-blur-sm"
+              >
+                <MessageCircle className="w-5 h-5" />
+                Join WhatsApp Channel
+              </a>
+            </div>
           </motion.div>
 
           {/* Stats */}
